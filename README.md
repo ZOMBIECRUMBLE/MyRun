@@ -2,6 +2,9 @@
 
 A free, private activity tracker. GPS recording runs in an Android foreground service, so it keeps
 tracking (and speaking your splits / turn directions) with the screen off.
+<p align="center">
+  <img src="myrun-banner.png" alt="MyRun Banner" width="100%">
+</p>
 
 ## Get the APK (no Android Studio needed)
 1. Create a free GitHub account and a new **private** repository.
